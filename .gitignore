@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+# 个人配置与打卡记录不要提交到仓库
+config.json
+checkins.json
+checkins.json.bak

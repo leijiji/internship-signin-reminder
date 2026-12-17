@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "internship-signin-reminder"
+version = "0.1.0"
+description = "实习签到提醒助手：到点多渠道提醒本人签到，记录打卡与连续统计，只提醒不代签"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "leijiji" }]
+keywords = ["internship", "checkin", "reminder", "签到", "实习"]
+dependencies = []
+
+[project.scripts]
+signin-reminder = "signin_reminder.cli:main"
+
+[tool.setuptools]
+packages = ["signin_reminder"]
