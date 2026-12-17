@@ -1,0 +1,40 @@
+{
+    "channels": {
+        "email": {
+            "enabled": true,
+            "from_addr": "your-qq@qq.com",
+            "password_env": "SIGNIN_SMTP_PASSWORD",
+            "smtp_host": "smtp.qq.com",
+            "smtp_port": 465,
+            "to_addrs": [
+                "your-qq@qq.com"
+            ],
+            "use_ssl": true,
+            "username": "your-qq@qq.com"
+        },
+        "terminal": {
+            "enabled": true
+        },
+        "webhook": {
+            "enabled": true,
+            "type": "wecom",
+            "url": "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=YOUR_KEY"
+        }
+    },
+    "data_file": "checkins.json",
+    "grace_minutes": 30,
+    "internship": {
+        "end_date": "2027-05-20",
+        "start_date": "2026-12-18"
+    },
+    "reminders": [
+        {
+            "label": "\u4e0b\u5348\u7b7e\u5230",
+            "time": "13:50"
+        },
+        {
+            "label": "\u665a\u4e0a\u7b7e\u5230",
+            "time": "20:00"
+        }
+    ]
+}
